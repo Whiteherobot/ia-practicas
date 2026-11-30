@@ -37,3 +37,7 @@ difuso, que con 5 reglas dejaba combinaciones sin cubrir.
 - Michael Franco ([@michfranko](https://github.com/michfranko))
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
